@@ -1,1 +1,1 @@
-This is a CI Projec
+This is a  CI project
